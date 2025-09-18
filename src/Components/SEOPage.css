@@ -1,0 +1,220 @@
+
+/* Hero Section with Background Image */
+.seo-hero {
+  background: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600&auto=format&fit=crop&q=80")
+    center center/cover no-repeat;
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Dark overlay */
+.seo-hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 31, 47, 0.6);
+  z-index: 0;
+}
+
+.seo-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.seo-hero .seo-title {
+  font-size: clamp(2rem, 5vw, 3.5rem); /* Auto scales */
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.seo-hero .seo-title span {
+  color: #ffcc00;
+}
+
+.seo-hero .seo-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.5rem);
+  margin-top: 20px;
+  line-height: 1.6;
+}
+
+/* About Section */
+.seo-about {
+  background: #fafafa;
+  padding: 60px 20px;
+}
+
+.seo-about h2 {
+  color: #1a1a1a;
+  font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+}
+
+.seo-about h4 {
+  color: #ff5722;
+  font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+}
+
+.seo-about p,
+.seo-about li {
+  color: #333;
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 1.8;
+}
+
+/* Icon Circle */
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  background: #e3f2fd;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+.icon-circle img {
+  max-width: 50%;
+}
+
+.icon-circle:hover {
+  transform: scale(1.1);
+  background: #bbdefb;
+}
+
+/* Section Titles */
+.seo-services h2,
+.seo-process h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+.seo-process li{
+      font-size: 20px;
+
+}
+.seo-process p{
+      font-size: 20px;
+
+}
+@media (max-width: 576px) {
+   .seo-process p{
+      font-size: 15px;
+
+} 
+.seo-process li{
+      font-size: 15px;
+
+}
+}
+/* Responsive Fixes */
+@media (max-width: 992px) {
+  .seo-about .row,
+  .seo-intro .row,
+  .seo-process .row {
+    text-align: center;
+     
+  }
+
+  .seo-about img,
+  .seo-intro img,
+  .seo-process img {
+    margin: 0 auto 20px auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .seo-hero {
+    min-height: 70vh;
+    padding: 40px 15px;
+  }
+
+  .seo-hero .seo-title {
+    font-size: 2rem;
+  }
+
+  .seo-hero .seo-subtitle {
+    font-size: 1rem;
+  }
+}
+.seo-intro p{
+     font-size: clamp(1rem, 2vw, 1.2rem);
+
+}
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, #0d1b2a, #1e293b);
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  padding: 4rem 2rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  margin: 0 auto; /* center section */
+  max-width: 900px; /* reduce width */
+  transition: transform 0.3s ease;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+  top: -50%;
+  left: -50%;
+  animation: rotateBG 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes rotateBG {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.cta-section .container {
+  position: relative;
+  z-index: 1; /* bring content above background animation */
+}
+
+.cta-title {
+  font-size: 2.5rem;
+  color: #fcd34d; /* accent color */
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.cta-subtitle {
+  color: #f1f5f9;
+  font-size: 1.1rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  background: #fcd34d;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(252, 211, 77, 0.5);
+  text-decoration: none;
+  transition: all 0.4s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 12px 30px rgba(252, 211, 77, 0.7);
+  background: linear-gradient(45deg, #fcd34d, #fbbf24);
+  color: #0d1b2a;
+}

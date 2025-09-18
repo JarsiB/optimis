@@ -1,0 +1,47 @@
+/* src/Components/Chatbot.css */
+
+.chatbot-hero {
+  background: url("https://media.istockphoto.com/id/2198245733/photo/ai-chatbot-conversation-assistant-woman-using-online-customer-service-with-chat-bot-to-get.webp?a=1&b=1&s=612x612&w=0&k=20&c=ibuwz7KtjYDxgLYcHV9Fh-pkZ8PpF5DhXjUH2giJwKs=")
+    no-repeat center center/cover;
+  height: 80vh; /* full screen height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+/* Dark overlay for readability */
+.chatbot-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  border-radius: inherit;
+}
+
+/* Content above overlay */
+.chatbot-hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.chatbot-title {
+  font-size: 3rem;
+  font-weight: bold;
+}
+
+.chatbot-subtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.btn-primary {
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-size: 1.1rem;
+}

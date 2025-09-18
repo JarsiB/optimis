@@ -1,0 +1,287 @@
+/* Hero Section with Background Image */
+.hero-section1 {
+  position: relative;
+  height: 80vh; /* Full screen */
+  background: url("https://dreamwebworld.com/wp-content/uploads/2024/06/Web-Design-High-Quality-PNG.png")
+    no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: rgb(3, 3, 3);
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6); /* Black overlay with opacity */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0 1rem;
+  z-index: 1;
+}
+
+.hero-title,
+.hero-subtitle,
+.btn-hero {
+  position: relative;
+  z-index: 2; /* Ensures text and button appear above overlay */
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  margin: 15px 0;
+}
+
+.btn-hero {
+  background: #facc15;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #e05500;
+  color: white;
+}
+
+
+/* Section Styling */
+.logo-info-section {
+  background: #f9f9f9;
+}
+
+.logo-info-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.logo-info-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* Image Styling */
+.logo-info-section img {
+  border-radius: 15px;
+  transition: transform 0.4s ease;
+}
+
+.logo-info-section img:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .logo-info-title {
+    font-size: 1.6rem;
+  }
+
+  .logo-info-text {
+    font-size: 1rem;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-section1 {
+    height: 80vh;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section1 {
+    height: 70vh;
+  }
+
+  .hero-title {
+    font-size: 1.6rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+}
+
+/* Features */
+.feature-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+  color: #ff6600;
+  margin-bottom: 15px;
+}
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, #ff6600, #ff3300);
+}
+
+.btn-cta {
+  background: #fff;
+  color: #ff3300;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-cta:hover {
+  background: #222;
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section1 {
+    height: 80vh;
+    padding: 20px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-logo {
+    width: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-section1 {
+    height: 70vh;
+  }
+
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .feature-card {
+    padding: 20px;
+  }
+
+  .feature-icon {
+    font-size: 2rem;
+  }
+}
+
+/*  */
+/* Section Styling */
+.logo-reasons-section {
+  background: #f8fafc; /* subtle gray */
+}
+
+/* Title */
+.reasons-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1f2937; /* dark gray */
+  margin-bottom: 20px;
+}
+
+/* List */
+.reasons-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.reasons-list li {
+  font-size: 1.15rem;
+  margin-bottom: 15px;
+  color: #374151; /* medium gray */
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.reasons-list li:hover {
+  transform: translateX(6px);
+  color: #111827; /* darker on hover */
+}
+
+/* Icons */
+.reason-icon {
+  color: #f59e0b; /* amber */
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+/* Image */
+.logo-reasons-section img {
+  border-radius: 18px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.logo-reasons-section img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .reasons-title {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .reasons-list li {
+    font-size: 1rem;
+  }
+
+  .logo-reasons-section img {
+    margin-top: 20px;
+  }
+}

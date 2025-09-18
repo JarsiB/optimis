@@ -1,0 +1,447 @@
+/* .crm-hero {
+  min-height: 80vh;
+  background-image: url('https://creationmds.com/wp-content/uploads/2023/11/numerique-presence-digitale-mds-creation-article-CRM-img2.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.crm-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.crm-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.crm-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.crm-subtitle {
+  font-size: 1.2rem;
+}
+
+.btn-primary {
+  background-color: #e2aa01;
+  border: none;
+  padding: 10px 30px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #cf9500;
+}
+
+.crm-content p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.7;
+} */
+/* Header Hero */
+.crm-hero {
+  min-height: 80vh;
+  background-image: url('https://creationmds.com/wp-content/uploads/2023/11/numerique-presence-digitale-mds-creation-article-CRM-img2.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: relative;
+}
+
+.crm-hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+.crm-hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+.crm-title {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.crm-subtitle {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.btn-primary {
+  background-color: #e2aa01;
+  border: none;
+  padding: 10px 30px;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #cf9500;
+}
+
+/* Content Section */
+.crm-content p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+/* Benefits Section */
+/* .crm-benefits {
+  background: #f8f9fa;
+}
+
+.crm-benefits .section-title {
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.benefit-card {
+  background: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.benefit-card i {
+  color: #e2aa01;
+} */
+
+/* How CRM Works Section */
+.crm-how .section-title {
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.how-card {
+  background: #fff;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.how-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.how-card i {
+  color: #e2aa01;
+}
+
+/* CTA Section */
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, #0d1b2a, #1e293b);
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  padding: 4rem 2rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  margin: 0 auto; /* center section */
+  max-width: 900px; /* reduce width */
+  transition: transform 0.3s ease;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+  top: -50%;
+  left: -50%;
+  animation: rotateBG 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes rotateBG {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.cta-section .container {
+  position: relative;
+  z-index: 1; /* bring content above background animation */
+}
+
+.cta-title {
+  font-size: 2.5rem;
+  color: #fcd34d; /* accent color */
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.cta-subtitle {
+  color: #f1f5f9;
+  font-size: 1.1rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  background: #fcd34d;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(252, 211, 77, 0.5);
+  text-decoration: none;
+  transition: all 0.4s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 12px 30px rgba(252, 211, 77, 0.7);
+  background: linear-gradient(45deg, #fcd34d, #fbbf24);
+  color: #0d1b2a;
+}
+
+/*  */
+.crm-action {
+  position: relative;
+  padding: 80px 0;
+  background: #f5f6fa;
+}
+
+.crm-action .section-title {
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+/* Container for flow */
+.crm-action-flow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+/* Cards */
+.action-item {
+  width: 30%;
+}
+
+.action-card {
+  background: linear-gradient(135deg, #fff, #ffe8b3);
+  border-radius: 20px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.action-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+
+/* Floating icon */
+.action-icon i {
+  font-size: 2.5rem;
+  color: #e2aa01;
+  margin-bottom: 15px;
+  display: inline-block;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Center connecting line */
+.center-line {
+  width: 30%;
+  height: 4px;
+  background: #e2aa01;
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+  border-radius: 2px;
+}
+
+/* Left card animation from left */
+.action-item.left .action-card {
+  margin-right: auto;
+}
+
+/* Right card animation from right */
+.action-item.right .action-card {
+  margin-left: auto;
+}
+
+/* Floating animation for icons */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .crm-action-flow {
+    flex-direction: column;
+  }
+  .center-line {
+    width: 4px;
+    height: 60px;
+    margin: 20px 0;
+  }
+  .action-item {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}
+
+/*  */
+
+
+/* Base Styles */
+.crm-title {
+  font-size: 4rem;
+  font-weight: 700;
+  color: #fcd34d;
+  position: relative;
+}
+
+.crm-subtitle {
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.crm-hero {
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0 15px;
+}
+
+/* Button */
+.crm-hero .btn-lg {
+  font-size: 1.25rem;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+}
+
+/* Media Queries */
+
+/* Tablets (768px - 991px) */
+@media (max-width: 991px) {
+  .crm-title {
+    font-size: 3rem;
+  }
+  .crm-subtitle {
+    font-size: 1.1rem;
+  }
+  .crm-hero .btn-lg {
+    font-size: 1.1rem;
+    padding: 0.6rem 1.8rem;
+  }
+}
+
+/* Mobile Devices (max-width: 767px) */
+@media (max-width: 767px) {
+  .crm-title {
+    font-size: 2rem;
+  }
+  .crm-subtitle {
+    font-size: 1rem;
+  }
+  .crm-hero {
+    height: 70vh;
+    padding: 0 10px;
+  }
+  .crm-hero .btn-lg {
+    font-size: 1rem;
+    padding: 0.5rem 1.5rem;
+  }
+}
+
+
+.crm-title::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  /* background: #ffc107; */
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.crm-para {
+  color: #555;
+  line-height: 1.7;
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.crm-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.crm-list li {
+  background: #eaf4ff;
+  margin-bottom: 12px;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1.05rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.crm-list li i {
+  font-size: 1.3rem;
+  color: #007bff;
+}
+
+.crm-list li:hover {
+  background: #007bff;
+  color: #fff;
+}
+
+.crm-list li:hover i {
+  color: #ffc107;
+}
+
+.crm-img {
+  max-width: 90%;
+  /* border-radius: 12px; */
+  /* box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.1); */
+  transition: transform 0.4s ease;
+}
+
+.crm-img:hover {
+  transform: scale(1.05);
+}
+
+
+
+/*  */

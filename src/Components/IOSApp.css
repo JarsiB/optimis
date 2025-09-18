@@ -1,0 +1,477 @@
+/* Full-screen Hero Section with Background Image */
+.ios-hero-full {
+  background: url('https://i.pinimg.com/originals/55/89/1a/55891a685032550a1ce45ec25d211021.jpg') 
+              center center/cover no-repeat;
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.ios-hero-full::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 31, 47, 0.6); /* Dark overlay for readability */
+  z-index: 0;
+}
+
+.ios-hero-full .container {
+  position: relative;
+  z-index: 1;
+}
+
+.ios-hero-full h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.ios-hero-full h1 span {
+  color: #ffcc00;
+}
+
+.ios-hero-full p {
+  font-size: 1.2rem;
+  margin-top: 20px;
+}
+
+.ios-hero-full .hero-btn {
+  padding: 12px 35px;
+  font-size: 1.2rem;
+  border-radius: 50px;
+  border: 2px solid #ffcc00;
+  background: transparent;
+  color: #ffcc00;
+  transition: all 0.4s ease;
+}
+
+.ios-hero-full .hero-btn:hover {
+  background: #ffcc00;
+  color: #0a1f2f;
+  transform: scale(1.05);
+}
+/* --- iOS Features Section --- */
+.ios-features {
+  background: #f8f9fa;
+  padding: 100px 0;
+}
+
+.ios-features h2 {
+  font-size: 3rem; /* increased font size */
+  font-weight: 700;
+  color: #0a1f2f;
+  margin-bottom: 50px;
+}
+
+.feature-card {
+  background: #fff;
+  border-radius: 25px;
+  padding: 40px 20px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15);
+}
+
+.feature-card h4 {
+  font-size: 1.8rem; /* bigger title */
+  font-weight: 600;
+  color: #0a1f2f;
+  margin-bottom: 20px;
+}
+
+.feature-card p {
+  font-size: 1.2rem; /* bigger text */
+  color: #555;
+  line-height: 1.6;
+}
+
+/* --- iOS Process Section --- */
+.ios-process {
+  padding: 100px 0;
+}
+
+.ios-process h2 {
+  font-size: 2.8rem; /* bigger section title */
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #0a1f2f;
+}
+
+.ios-process p, .ios-process ul li {
+  font-size: 1.2rem; /* bigger paragraph */
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.ios-process ul li {
+  list-style: disc inside;
+  margin-left: 15px;
+}
+
+/* Process Image */
+.process-img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+/* --- iOS Advantages Section --- */
+
+
+/* CTA Section */
+.cta-section {
+  background: linear-gradient(135deg, #0d1b2a, #1e293b);
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  padding: 4rem 2rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  margin: 0 auto; /* center section */
+  max-width: 900px; /* reduce width */
+  transition: transform 0.3s ease;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%);
+  top: -50%;
+  left: -50%;
+  animation: rotateBG 20s linear infinite;
+  z-index: 0;
+}
+
+@keyframes rotateBG {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.cta-section .container {
+  position: relative;
+  z-index: 1; /* bring content above background animation */
+}
+
+.cta-title {
+  font-size: 2.5rem;
+  color: #fcd34d; /* accent color */
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.cta-subtitle {
+  color: #f1f5f9;
+  font-size: 1.1rem;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  background: #fcd34d;
+  border-radius: 50px;
+  box-shadow: 0 8px 20px rgba(252, 211, 77, 0.5);
+  text-decoration: none;
+  transition: all 0.4s ease;
+}
+
+.cta-btn:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 12px 30px rgba(252, 211, 77, 0.7);
+  background: linear-gradient(45deg, #fcd34d, #fbbf24);
+  color: #0d1b2a;
+}
+/* ------------------ Responsive CSS ------------------ */
+
+/* Global adjustments for smaller screens */
+@media (max-width: 1200px) {
+  .ios-hero-full h1 {
+    font-size: 2.5rem;
+  }
+
+  .ios-hero-full p {
+    font-size: 1.1rem;
+  }
+
+  .feature-card h4,
+  .adv-card h5 {
+    font-size: 1.6rem;
+  }
+
+  .feature-card p,
+  .adv-card p,
+  .ios-process p,
+  .ios-process ul li {
+    font-size: 1.1rem;
+  }
+
+  .cta-title {
+    font-size: 2.2rem;
+  }
+
+  .cta-subtitle {
+    font-size: 1rem;
+  }
+
+  .cta-btn {
+    font-size: 1rem;
+    padding: 0.6rem 1.5rem;
+  }
+}
+
+/* Medium screens: tablets */
+@media (max-width: 992px) {
+  .ios-hero-full h1 {
+    font-size: 2.2rem;
+  }
+
+  .ios-hero-full p {
+    font-size: 1rem;
+  }
+
+  .feature-card,
+  .adv-card {
+    padding: 30px 15px;
+  }
+
+  .feature-card h4,
+  .adv-card h5 {
+    font-size: 1.5rem;
+  }
+
+  .ios-process h2 {
+    font-size: 2.4rem;
+  }
+
+  .ios-process p,
+  .ios-process ul li {
+    font-size: 1rem;
+  }
+
+  .cta-title {
+    font-size: 2rem;
+  }
+
+  .cta-subtitle {
+    font-size: 0.95rem;
+  }
+
+  .cta-btn {
+    font-size: 0.95rem;
+    padding: 0.5rem 1.5rem;
+  }
+}
+
+/* Small screens: mobile phones */
+@media (max-width: 768px) {
+  .ios-hero-full {
+    min-height: 70vh;
+    padding: 0 15px;
+  }
+
+  .ios-hero-full h1 {
+    font-size: 2rem;
+  }
+
+  .ios-hero-full p {
+    font-size: 0.95rem;
+  }
+
+  .feature-card,
+  .adv-card {
+    padding: 25px 15px;
+  }
+
+  .feature-card h4,
+  .adv-card h5 {
+    font-size: 1.4rem;
+  }
+
+  .ios-process h2 {
+    font-size: 2rem;
+  }
+
+  .ios-process p,
+  .ios-process ul li {
+    font-size: 0.95rem;
+  }
+
+  .cta-title {
+    font-size: 1.8rem;
+  }
+
+  .cta-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .cta-btn {
+    font-size: 0.9rem;
+    padding: 0.5rem 1.3rem;
+  }
+
+  .process-img {
+    margin-bottom: 30px;
+  }
+}
+
+/* Extra small screens: very small mobile */
+@media (max-width: 480px) {
+  .ios-hero-full h1 {
+    font-size: 1.8rem;
+  }
+
+  .ios-hero-full p {
+    font-size: 0.85rem;
+  }
+
+  .feature-card h4,
+  .adv-card h5 {
+    font-size: 1.3rem;
+  }
+
+  .feature-card p,
+ 
+  .ios-process p,
+  .ios-process ul li {
+    font-size: 0.85rem;
+  }
+
+  .cta-title {
+    font-size: 1.6rem;
+  }
+
+  .cta-subtitle {
+    font-size: 0.85rem;
+  }
+
+  .cta-btn {
+    font-size: 0.85rem;
+    padding: 0.4rem 1.2rem;
+  }
+}
+
+/* Ensure images scale properly */
+img, .process-img, .hero-img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Ensure cards and CTA section adapt */
+.feature-card, .adv-card, .cta-section {
+  width: 100%;
+}
+/*  */
+/* ======= iOS Advantages Section ======= */
+/* ======= iOS Advantages Section ======= */
+.ios-advantages {
+  background-color: #f8f9fa;
+  padding: 5rem 1rem;
+}
+
+.ios-advantages h4 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #007bff;
+  margin-bottom: 2.5rem;
+}
+
+/* Common Card Styling */
+.adv-card {
+  border-radius: 1.2rem;
+  padding: 2rem 1.5rem;
+  color: #fff;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Card Hover */
+.adv-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Individual Card Styles */
+.adv-card:nth-child(1) {
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+}
+
+.adv-card:nth-child(2) {
+  background: linear-gradient(135deg, #28a745, #71e07e);
+}
+
+.adv-card:nth-child(3) {
+  background: linear-gradient(135deg, #ffc107, #ffdd57);
+  color: #343a40; /* dark text for yellow */
+}
+
+/* Card Headings */
+.adv-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Card Paragraph */
+.adv-card p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Optional: Add Icon Circles */
+.adv-card::before {
+  content: "";
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0.2;
+  background-color: #fff;
+}
+.ios-about {
+  background-color: #f8f9fa;
+}
+
+.ios-about h2 {
+  color: #007bff;
+}
+
+.ios-about p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: #495057;
+}
+
+.ios-about ul li {
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+  color: #343a40;
+}
+
+.ios-about img {
+  max-width: 80%;
+  transition: transform 0.3s ease;
+}
+
+.ios-about img:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,229 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+/* Apply global font */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding-top: 0;
+  background-color: #fff;
+}
+/* Default body (desktop/laptop) */
+
+
+/* Mobile screens fix for fixed-top navbar */
+@media (max-width: 768px) {
+  body {
+    padding-top: 130px; /* adjust to your navbar height */
+  }
+}
+
+body, html {
+  overflow-x: hidden; /* prevents horizontal scroll */
+}
+
+/* Hero Section Styling */.hero-section2 {
+  position: relative;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6), 
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("https://media.istockphoto.com/id/1336271758/photo/programming-source-code-on-digital-screen-software-developer-and-internet-programming-html.jpg?b=1&s=612x612&w=0&k=20&c=gRwoObRRb9se-I_gbJXKst1wtRvmpeVHiMHy0zm3Pa4=") 
+    center/cover no-repeat;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 3rem 1rem;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+/* Headline */
+.hero-section2 h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+/* Subtitle */
+.hero-section2 .lead {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: #f1f1f1;
+  margin-bottom: 1.5rem;
+}
+
+/* Paragraph */
+.hero-section2 p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.8;
+  color: #e5e5e5;
+}
+
+/* Floating animation */
+.float-text {
+  display: inline-block;
+  animation: floatY 3s ease-in-out infinite;
+}
+
+@keyframes floatY {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .hero-section2 h1 { font-size: 3rem; }
+  .hero-section2 .lead { font-size: 1.4rem; }
+  .hero-section2 p { font-size: 1.1rem; }
+}
+
+@media (max-width: 768px) {
+  .hero-section2 h1 { font-size: 2.5rem; }
+  .hero-section2 .lead { font-size: 1.2rem; }
+  .hero-section2 p { font-size: 1rem; }
+  .hero-section2 { padding: 2rem 1rem; min-height: 70vh; }
+}
+
+@media (max-width: 480px) {
+  .hero-section2 h1 { font-size: 2rem; }
+  .hero-section2 .lead { font-size: 1rem; }
+  .hero-section2 p { font-size: 0.9rem; }
+  .hero-section2 { padding: 1.5rem 1rem; min-height: 60vh; }
+}
+
+/* about */
+.about-half-circle {
+  background-color: #457d82; /* mustard yellow */
+  border-radius: 0 250px 250px 0; /* right half-circle effect */
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 3rem;
+}
+.about-half-circle h2 {
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.about-half-circle p {
+  line-height: 1.6;
+}
+/* service */
+
+
+ .service-card-inner:hover .service-img {
+          transform: scale(1.1);
+        }
+        .service-card-inner:hover .overlay {
+          background-color: rgba(0,0,0,0.6);
+        }
+        /* nav */
+
+        /* Navbar fade-in on page load */
+/* Remove Bootstrap's default caret arrow for dropdowns */
+
+/* Remove Bootstrap default caret */
+.navbar-nav .dropdown-toggle::after {
+  display: none !important;
+}
+
+/* Underline animation for dropdown */
+.navbar-nav .dropdown-toggle {
+  position: relative;
+}
+
+.navbar-nav .dropdown-toggle span {
+  position: relative;
+}
+
+.navbar-nav .dropdown-toggle span::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: orange;
+  left: 0;
+  bottom: -12px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.navbar-nav .dropdown-toggle:hover span::after {
+  transform: scaleX(1);
+}
+
+/* Navbar animation */
+.navbar {
+  transition: all 0.5s ease-in-out;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeInNavbar 1s forwards;
+}
+
+@keyframes fadeInNavbar {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Navbar link underline animation */
+.navbar-nav .nav-link {
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: orange;
+  left: 0;
+  bottom: -4px;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover::after {
+  transform: scaleX(1);
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ff6600;
+  transform: scale(1.05);
+}
+
+
+/*  */
+.step-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+          }   .step-card:hover {
+            transform: translateY(-8px) scale(1.03);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+          }
+
+          .step-icon {
+            animation: bounce 2s infinite;
+          }
+
+          @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-8px); }
+          }
+          html {
+  scroll-behavior: smooth;
+}
+/*  */

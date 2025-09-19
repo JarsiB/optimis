@@ -2,7 +2,7 @@
   position: relative; /* needed for overlay */
   background: url("https://nickjanetakis.com/assets/blog/cards/how-to-transfer-a-domain-name-with-zero-downtime-97a44aa3eb4f1447903996f8c87022dc3bedfad55a245ccefc38a58333727820.jpg")
     center/cover no-repeat;
-  min-height: 80vh;
+  min-height: 90vh;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -15,7 +15,7 @@
   top: 0;
   left: 0;
   width: 100%;
-  min-height: 80vh;
+  min-height: 90vh;
   background-color: rgba(0, 0, 0, 0.5);
   z-index: 1;
 }

@@ -1,60 +1,6 @@
-/* .crm-hero {
-  min-height: 80vh;
-  background-image: url('https://creationmds.com/wp-content/uploads/2023/11/numerique-presence-digitale-mds-creation-article-CRM-img2.jpg');
-  background-size: cover;
-  background-position: center;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  position: relative;
-}
 
-.crm-hero::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0,0,0,0.5);
-  z-index: 1;
-}
-
-.crm-hero .container {
-  position: relative;
-  z-index: 2;
-}
-
-.crm-title {
-  font-size: 2.8rem;
-  font-weight: 700;
-}
-
-.crm-subtitle {
-  font-size: 1.2rem;
-}
-
-.btn-primary {
-  background-color: #e2aa01;
-  border: none;
-  padding: 10px 30px;
-  font-size: 1rem;
-  transition: 0.3s;
-}
-
-.btn-primary:hover {
-  background-color: #cf9500;
-}
-
-.crm-content p {
-  color: #555;
-  font-size: 1rem;
-  line-height: 1.7;
-} */
-/* Header Hero */
 .crm-hero {
-  min-height: 80vh;
+  min-height: 90vh;
   background-image: url('https://creationmds.com/wp-content/uploads/2023/11/numerique-presence-digitale-mds-creation-article-CRM-img2.jpg');
   background-size: cover;
   background-position: center;

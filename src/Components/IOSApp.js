@@ -5,9 +5,12 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 
 export default function IOSApp() {
-  useEffect(() => {
-    AOS.init({ duration: 1200 });
-  }, []);
+ useEffect(() => {
+     AOS.init({
+       duration: 1000, 
+       once: true,
+     });
+   }, []);
 
   return (
     <div>

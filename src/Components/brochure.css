@@ -3,7 +3,7 @@
   background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)),
     url("https://images.unsplash.com/photo-1556943418-0e5712249b9d?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D")
       no-repeat center center/cover;
-  min-height: 80vh; /* full screen */
+  min-height: 90vh; /* full screen */
   display: flex;
   justify-content: center;
   align-items: center;

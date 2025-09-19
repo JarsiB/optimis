@@ -5,7 +5,10 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 export default function AndroidApp() {
   useEffect(() => {
-    AOS.init({ duration: 1000 }); // animations last 1000ms and play once
+    AOS.init({
+      duration: 1000, 
+      once: true,
+    });
   }, []);
   return (
     <div>

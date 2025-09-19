@@ -6,7 +6,10 @@ import "aos/dist/aos.css";
 import { useEffect } from "react";
 const CopyrightPage = () => {
    useEffect(() => {
-     AOS.init({ duration: 1200 });
+     AOS.init({
+       duration: 1000,
+       once: true,
+     });
    }, []);
   return (
     <div className="copyright-page">

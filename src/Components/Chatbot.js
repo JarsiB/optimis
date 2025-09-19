@@ -7,15 +7,22 @@ import "aos/dist/aos.css";
 import { useEffect } from "react";
 
 export default function Chatbot() {
-   useEffect(() => {
-     AOS.init({ duration: 1200 });
-   }, []);
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  }, []);
   return (
     <div>
       {/* Hero Section */}
       <header className="chatbot-hero d-flex align-items-center text-center text-white mt-5 p-2">
         <div className="container ">
-          <h1 className="chatbot-title mb-3" data-aos="zoom-in">
+          <h1
+            className="chatbot-title mb-3"
+            data-aos="zoom-in"
+            style={{ color: "#fcd34d" }}
+          >
             Engage Smarter with Our Chatbot
           </h1>
           <p className="chatbot-subtitle mb-4" data-aos="zoom-in">

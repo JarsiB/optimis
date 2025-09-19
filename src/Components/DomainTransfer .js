@@ -14,15 +14,18 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
 const DomainTransfer = () => {
-   useEffect(() => {
-     AOS.init({ duration: 1200 });
-   }, []);
+ useEffect(() => {
+   AOS.init({
+     duration: 1000,
+     once: true,
+   });
+ }, []);
     
   return (
     <div className="domain-transfer-page">
       {/* Hero Section */}
-      <section className="transfer-hero text-white text-center d-flex align-items-center">
-        <div className="container" data-aos="zoom-in">
+      <section className="transfer-hero text-white text-center d-flex align-items-center mt-5">
+        <div className="container mt-5" data-aos="zoom-in">
           <h1
             className="display-3 fw-bold mb-3 animate__animated animate__fadeInDown"
             style={{ color: "#facc15" }}

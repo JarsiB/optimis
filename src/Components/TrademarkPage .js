@@ -7,7 +7,10 @@ import { useEffect } from "react";
 
 const TrademarkPage = () => {
      useEffect(() => {
-       AOS.init({ duration: 1200 });
+       AOS.init({
+         duration: 1000,
+         once: true,
+       });
      }, []);
   return (
     <div className="trademark-page">

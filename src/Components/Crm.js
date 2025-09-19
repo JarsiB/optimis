@@ -5,9 +5,12 @@ import "aos/dist/aos.css";
 import { useEffect } from "react";
 
 export default function CRM() {
-   useEffect(() => {
-     AOS.init({ duration: 1200 });
-   }, []);
+  useEffect(() => {
+    AOS.init({
+      duration: 1000,
+      once: true,
+    });
+  }, []);
   return (
     <div>
       {/* Header Section */}

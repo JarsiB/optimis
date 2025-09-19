@@ -10,8 +10,16 @@ import {
 } from "react-icons/fa";
 import "../Components/Dynamic.css";
 import { FaGlobe } from "react-icons/fa"; // you can choose any other icon too
-
+import AOS from "aos";
+import "aos/dist/aos.css";
+import { useEffect } from "react";
 function DynamicWebsite() {
+   useEffect(() => {
+     AOS.init({
+       duration: 1000, 
+       once: true, 
+     });
+   }, []);
   return (
     <div>
       {/* Hero Section */}

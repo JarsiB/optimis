@@ -4,9 +4,12 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from "react";
 const HostingPage = () => {
-   useEffect(() => {
-     AOS.init({ duration: 1200 });
-   }, []);
+ useEffect(() => {
+   AOS.init({
+     duration: 1000,
+     once: true,
+   });
+ }, []);
   const plans = [
     {
       name: "Basic",
@@ -87,7 +90,7 @@ const HostingPage = () => {
           backgroundSize: "cover",
           backgroundPosition: "center",
           backgroundRepeat: "no-repeat",
-          minHeight: "80vh",
+          minHeight: "90vh",
           position: "relative",
         }}
       >

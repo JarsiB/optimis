@@ -14,7 +14,10 @@ import { useEffect } from "react";
 
 function StaticWebsite() {
    useEffect(() => {
-     AOS.init({ duration: 1200 });
+     AOS.init({
+       duration: 1000, // animation speed
+       once: true, // animation once dhan nadakum
+     });
    }, []);
   return (
     <div>
@@ -24,7 +27,7 @@ function StaticWebsite() {
         style={{
           background:
             "url('https://png.pngtree.com/thumb_back/fw800/background/20250907/pngtree-smart-bi-and-business-analysis-ba-with-kpi-dashboard-concept-website-image_19013831.webp') center/cover no-repeat",
-          height: "80vh",
+          height: "90vh",
         }}
       >
         <div className="container">

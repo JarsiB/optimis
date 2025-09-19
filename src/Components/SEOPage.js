@@ -3,9 +3,12 @@ import AOS from "aos";
 import "./SEOPage.css";
 
 export default function SEOPage() {
-  useEffect(() => {
-    AOS.init({ duration: 1000 }); // duration = animation speed
-  }, []);
+ useEffect(() => {
+     AOS.init({
+       duration: 1000, 
+       once: true,
+     });
+   }, []);
   return (
     <div>
       {/* Hero Section */}

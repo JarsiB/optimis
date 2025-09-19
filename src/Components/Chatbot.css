@@ -3,7 +3,7 @@
 .chatbot-hero {
   background: url("https://media.istockphoto.com/id/2198245733/photo/ai-chatbot-conversation-assistant-woman-using-online-customer-service-with-chat-bot-to-get.webp?a=1&b=1&s=612x612&w=0&k=20&c=ibuwz7KtjYDxgLYcHV9Fh-pkZ8PpF5DhXjUH2giJwKs=")
     no-repeat center center/cover;
-  height: 80vh; /* full screen height */
+  height: 90vh; /* full screen height */
   display: flex;
   justify-content: center;
   align-items: center;

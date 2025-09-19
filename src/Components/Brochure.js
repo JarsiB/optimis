@@ -2,8 +2,16 @@ import React from "react";
 import "bootstrap/dist/css/bootstrap.min.css";
 import { FaRocket, FaFileAlt, FaStar, FaCheckCircle } from "react-icons/fa";
 import "../Components/brochure.css";
-
+import AOS from "aos";
+import "aos/dist/aos.css";
+import { useEffect } from "react";
 export default function Brochure() {
+  useEffect(() => {
+      AOS.init({
+        duration: 1000, 
+        once: true,
+      });
+    }, []);
   return (
     <div className="brochure-page">
       {/* Hero Section with Background Image */}

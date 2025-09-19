@@ -18,7 +18,10 @@ import { useEffect } from "react";
 
 export default function EcommercePage() {
   useEffect(() => {
-    AOS.init({ duration: 1200});
+    AOS.init({
+      duration: 1000, 
+      once: true, 
+    });
   }, []);
 
   return (

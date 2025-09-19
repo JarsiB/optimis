@@ -16,14 +16,17 @@ import {
 
 import "../Components/logo.css";
 export default function LogoCreation() {
-   useEffect(() => {
-     AOS.init({ duration: 1000 }); // duration = animation speed
-   }, []);
+  useEffect(() => {
+      AOS.init({
+        duration: 1000, 
+        once: true,
+      });
+    }, []);
   return (
     <div className="logo-page">
       {/* Hero Section */}
       {/* Hero Section */}
-      <header className="hero-section1 d-flex align-items-center justify-content-center text-center">
+      <header className="hero-section1 d-flex align-items-center justify-content-center text-center mt-5">
         <div className="hero-overlay"></div> {/* Overlay behind content */}
         <div className="hero-content">
           <h1 className="hero-title">Custom Logo Design</h1>

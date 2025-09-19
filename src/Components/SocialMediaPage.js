@@ -4,9 +4,12 @@ import "aos/dist/aos.css";
 import "./SocialMediaPage.css";
 
 export default function SocialMediaPage() {
-  useEffect(() => {
-    AOS.init({ duration: 1000});
-  }, []);
+ useEffect(() => {
+     AOS.init({
+       duration: 1000, 
+       once: true,
+     });
+   }, []);
 
   return (
     <div>

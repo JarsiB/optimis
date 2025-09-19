@@ -31,9 +31,12 @@ const testimonials = [
 ];
 
 const Testimonial = () => {
-  useEffect(() => {
-    AOS.init({ duration: 1000, easing: "ease-in-out",  });
-  }, []);
+ useEffect(() => {
+   AOS.init({
+     duration: 1000,
+     once: true,
+   });
+ }, []);
 
   return (
     <section className="py-5" style={{ backgroundColor: "#f8f9fa" }}>

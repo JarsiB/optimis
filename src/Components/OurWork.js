@@ -32,9 +32,12 @@ const workingSteps = [
 ];
 
 const OurWork = () => {
-  useEffect(() => {
-    AOS.init({ duration: 1000,  });
-  }, []);
+ useEffect(() => {
+   AOS.init({
+     duration: 1000,
+     once: true,
+   });
+ }, []);
 
   return (
     <section className="py-5" style={{ backgroundColor: "#faf9f8ff" }}>

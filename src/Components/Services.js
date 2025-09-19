@@ -44,10 +44,12 @@ const services = [
 ];
 
 function Services() {
-  useEffect(() => {
-    AOS.init({ duration: 1000, easing: "ease-in-out" });
-  }, []);
-
+ useEffect(() => {
+   AOS.init({
+     duration: 1000,
+     once: true,
+   });
+ }, []);
   return (
     <section id="services" className="py-5" style={{ backgroundColor: "#fff" }}>
       <div className="container">
